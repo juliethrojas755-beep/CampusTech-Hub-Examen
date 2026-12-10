@@ -308,3 +308,5 @@ intervenidos y la validación técnica que el equipo aplicó sobre ese código.
 
 EXAMEN 
 ![Commit 1](image.png)
+![commit 3](<Captura desde 2026-12-10 16-54-47.png>)
+![commit 3](image-1.png)
