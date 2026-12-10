@@ -3,7 +3,7 @@
  import com.campustech.hub.dto.EnrollmentResponse;
  import com.campustech.hub.exception.ErrorResponse;
  import com.campustech.hub.service.EnrollmentService;
-@@ -9,6 +10,7 @@ import io.swagger.v3.oas.annotations.media.Schema;
+io.swagger.v3.oas.annotations.media.Schema;
  import io.swagger.v3.oas.annotations.responses.ApiResponse;
  import io.swagger.v3.oas.annotations.responses.ApiResponses;
  import io.swagger.v3.oas.annotations.tags.Tag;
@@ -11,7 +11,7 @@
  import org.springframework.http.HttpHeaders;
  import org.springframework.http.HttpStatus;
  import org.springframework.http.MediaType;
-@@ -17,8 +19,10 @@ import org.springframework.http.ResponseEntity;
+import org.springframework.http.ResponseEntity;
  import org.springframework.security.core.Authentication;
  import org.springframework.web.bind.annotation.DeleteMapping;
  import org.springframework.web.bind.annotation.GetMapping;
@@ -22,7 +22,7 @@
  import org.springframework.web.bind.annotation.RequestMapping;
  import org.springframework.web.bind.annotation.RestController;
  
-public class EnrollmentController {
+public class AttendenceCOtroller {
          return ResponseEntity.ok(
                  enrollmentService.attendeesByWorkshop(workshopId));
      }
@@ -67,5 +67,7 @@ public class EnrollmentController {
                          .anyRequest().denyAll())
                  .authenticationProvider(authenticationProvider)
                  .addFilterBefore(jwtAuthenticationFilter, UsernamePasswordAuthenticationFilter.class);
+
+
 
 
